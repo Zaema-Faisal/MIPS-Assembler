@@ -1,0 +1,9 @@
+ori $t0,$zero,5
+ori $t1,$zero,10
+add $t2,$t0,$t1
+slt $t3,$t0,$t1
+beq $t3,$zero,skip
+addi $t2,$t2,1
+skip:
+sw $t2,0($sp)
+j skip

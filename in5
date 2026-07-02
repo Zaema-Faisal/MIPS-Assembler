@@ -1,0 +1,9 @@
+loop:
+lw $t0,0($s0)
+addi $s0,$s0,4
+addi $t1,$t1,1
+slt $t2,$t1,$s1
+beq $t2,$zero,done
+j loop
+done:
+sw $t0,0($s2)
